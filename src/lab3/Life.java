@@ -4,7 +4,6 @@ public class Life extends Policy{
 	// instance variables
     private int age;
     private double term;
-    private double commission;
     
     // constructors
     public Life() {
