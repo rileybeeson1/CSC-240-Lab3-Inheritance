@@ -1,6 +1,6 @@
 package lab3;
 
-public class Policy
+public abstract class Policy
 {
 	protected String firstName;
 	protected String lastName;
@@ -27,7 +27,7 @@ public class Policy
     public String getLastName() { return lastName; }
     public double getCommission() { return commission; }
     
-    public void computeCommission() {}
+    public abstract void computeCommission();
     
     
 }
